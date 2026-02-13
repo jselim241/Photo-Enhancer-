@@ -1,0 +1,7 @@
+{
+  "name": "LumixAI Photo Enhancer",
+  "description": "A premium AI-powered photo enhancement suite that transforms standard photos into studio-quality DSLR images using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
